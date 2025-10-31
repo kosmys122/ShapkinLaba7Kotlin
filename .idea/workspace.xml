@@ -4,12 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="08cca9ae-21f2-456d-8cf3-f6014da662a1" name="Changes" comment="Лаба 7">
-      <change afterPath="$PROJECT_DIR$/src/transport/Bus.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/transport/Plane.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/transport/Program.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/transport/Taxi.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/transport/Transport.kt" afterDir="false" />
+    <list default="true" id="08cca9ae-21f2-456d-8cf3-f6014da662a1" name="Changes" comment="Задание 1">
+      <change afterPath="$PROJECT_DIR$/src/artifact/ArtifactDemo.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/artifact/MagicItem.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/artifact/Potion.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/artifact/Relic.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/artifact/Weapon.kt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -27,6 +27,9 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
@@ -86,11 +89,20 @@
       <option name="project" value="LOCAL" />
       <updated>1761894007502</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Задание 1">
+      <option name="closed" value="true" />
+      <created>1761895996459</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1761895996459</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Лаба 7" />
-    <option name="LAST_COMMIT_MESSAGE" value="Лаба 7" />
+    <MESSAGE value="Задание 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="Задание 1" />
   </component>
 </project>
