@@ -1,0 +1,26 @@
+package magic
+
+class Spell(
+    name: String,
+    var width: Int,
+    var height: Int,
+    symbol: String
+): MagicEffect(name,symbol,0){
+    constructor(name: String,size: Int,symbol: String) : this(name,width=size,height=size,symbol)
+    constructor() : this("",0,0,"")
+    fun cast(){
+        println("Кастуем ${name}!")
+        repeat(height){
+            repeat(width){
+                print(symbol)
+            }
+            println()
+        }
+    }
+    fun area():Int{
+        return width*height
+    }
+    fun description():String{
+        return "Заклинание $name занимает область ${width}x$height"
+    }
+}
