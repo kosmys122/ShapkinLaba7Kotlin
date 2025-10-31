@@ -4,40 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="08cca9ae-21f2-456d-8cf3-f6014da662a1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/KotlinJavaRuntime.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Laba6.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Program.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/characters/Boss.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/characters/Enemy.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/characters/GameCharacter.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/characters/Hero.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/characters/NPC.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/characters/Person.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/items/Item.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/items/Shop.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/magic/CasteMagic.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/magic/InstantSpell.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/magic/MagicEffect.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/magic/Spell.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pets/Bear.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pets/Cat.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pets/Eagle.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pets/Pet.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pets/PetShop.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/pets/Wolf.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/world/Contract.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/world/Guild.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/world/Mission.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/world/Quest.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/world/SpecialOperation.kt" afterDir="false" />
+    <list default="true" id="08cca9ae-21f2-456d-8cf3-f6014da662a1" name="Changes" comment="Лаба 7">
+      <change afterPath="$PROJECT_DIR$/src/transport/Bus.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/transport/Plane.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/transport/Program.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/transport/Taxi.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/transport/Transport.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,8 +20,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Kotlin File" />
         <option value="Kotlin Class" />
+        <option value="Kotlin File" />
       </list>
     </option>
   </component>
@@ -66,18 +39,18 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Kotlin.GuildKt.executor": "Run",
-    "Kotlin.PersonKt.executor": "Run",
-    "Kotlin.PetShopKt.executor": "Run",
-    "Kotlin.ProgramKt.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Kotlin.GuildKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PersonKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.PetShopKt.executor&quot;: &quot;Run&quot;,
+    &quot;Kotlin.ProgramKt.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\kosmy\OneDrive\Рабочий стол\Kotlin\Laba6\src\characters" />
@@ -105,6 +78,19 @@
       <option name="presentableId" value="Default" />
       <updated>1761252132946</updated>
     </task>
+    <task id="LOCAL-00001" summary="Лаба 7">
+      <option name="closed" value="true" />
+      <created>1761894007502</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761894007502</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Лаба 7" />
+    <option name="LAST_COMMIT_MESSAGE" value="Лаба 7" />
   </component>
 </project>
