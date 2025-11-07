@@ -11,6 +11,7 @@ class Quest (
         println("Название квеста: ${this.title} Время выполнения: ${this.duration} Награда: ${this.reward} золотых Уровень сложности: ${this.difficulty}, Тип квеста: ${questType.description}")
     }
     //constructor() : this("",0,0,"")
+    constructor(name:String): this(name,0,0,"",questType=QuestType.ESCORT)
     fun isHard(): Boolean{
         return difficulty.lowercase()=="сложный"
     }
