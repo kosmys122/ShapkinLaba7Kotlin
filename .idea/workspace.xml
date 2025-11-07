@@ -4,13 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="08cca9ae-21f2-456d-8cf3-f6014da662a1" name="Changes" comment="Задание 1">
-      <change afterPath="$PROJECT_DIR$/src/artifact/ArtifactDemo.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/artifact/MagicItem.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/artifact/Potion.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/artifact/Relic.kt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/artifact/Weapon.kt" afterDir="false" />
+    <list default="true" id="08cca9ae-21f2-456d-8cf3-f6014da662a1" name="Changes" comment="Задание 2">
+      <change afterPath="$PROJECT_DIR$/src/characters/Trader.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/files/ToDoApp.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/world/QuestType.kt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/characters/Person.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/characters/Person.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/world/Guild.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/world/Guild.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/world/Quest.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/world/Quest.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,6 +21,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Kotlin Enum" />
         <option value="Kotlin Class" />
         <option value="Kotlin File" />
       </list>
@@ -28,6 +30,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;kosmys122&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/kosmys122/ShapkinLaba7Kotlin.git",
+    "accountId": "535e8904-49f0-464e-8394-d8e3cbb04bee"
+  }
+}]]></component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
@@ -42,18 +56,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Kotlin.GuildKt.executor&quot;: &quot;Run&quot;,
-    &quot;Kotlin.PersonKt.executor&quot;: &quot;Run&quot;,
-    &quot;Kotlin.PetShopKt.executor&quot;: &quot;Run&quot;,
-    &quot;Kotlin.ProgramKt.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Kotlin.ArtifactDemoKt.executor": "Run",
+    "Kotlin.GuildKt.executor": "Run",
+    "Kotlin.PersonKt.executor": "Run",
+    "Kotlin.PetShopKt.executor": "Run",
+    "Kotlin.ProgramKt.executor": "Run",
+    "Kotlin.ToDoAppKt.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Работы студентов/ShapkinLaba8Kotlin"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\kosmy\OneDrive\Рабочий стол\Kotlin\Laba6\src\characters" />
@@ -97,12 +114,21 @@
       <option name="project" value="LOCAL" />
       <updated>1761895996459</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Задание 2">
+      <option name="closed" value="true" />
+      <created>1761898275655</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1761898275655</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Лаба 7" />
     <MESSAGE value="Задание 1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Задание 1" />
+    <MESSAGE value="Задание 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Задание 2" />
   </component>
 </project>

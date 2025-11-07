@@ -1,4 +1,6 @@
 package characters
+import world.Quest
+import world.QuestType
 fun main(){
 //    val blacksmith=NPC("Кузнец Ульфрик", hasQuest=true)
 //    println(blacksmith.qiveQuest())
@@ -13,7 +15,12 @@ fun main(){
 //    (enemy as Enemy).takeDamage(20)
 //    enemy.takeDamage(20)
 //    println(enemy.name)
-
+    val trader= Trader("Ральф")
+    trader.addQuest(Quest("Собрать травы",2,50,"Лёгкий", QuestType.DELIVERY))
+    trader.addQuest(Quest("Убить волков",3,100,"Средний", QuestType.ELIMINATION))
+    trader.showAvaliableQuests()
+    val selectedQuest=trader.giveQuest(1)
+    selectedQuest.describe()
 
 
 
